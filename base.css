@@ -112,3 +112,4 @@ body{width:1440px;position:relative;overflow-x:hidden;padding-bottom:150px}
 .app.bounce{animation:dockb .6s ease-out}
 .static *,.static *::before,.static *::after{animation:none!important;transition:none!important}
 .static .sel{background-size:100% 100%!important}
+body{margin-left:auto!important;margin-right:auto!important}
