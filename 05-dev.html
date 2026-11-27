@@ -1,0 +1,127 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mariem Ayadi · Front-End</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="base.css"><style>
+html{overflow-x:hidden;background:#F6F4F0}
+.dock-wrap{bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+.dock{pointer-events:auto}
+.app{display:block;transition:transform .12s ease-out,margin .12s ease-out}
+.app .tip{display:none}
+.app:hover .tip,.app:focus-visible .tip{display:block;transform:translateX(-50%) scale(.8)}
+.app:focus-visible{outline:2px solid #1F7BFF;outline-offset:4px;border-radius:16px}
+[data-go]{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.app{transition:none}}
+</style></head><body><header class="top"><div class="logo" data-go="index.html"><i>ma</i>mariem ayadi</div>
+<div class="mid"><span class="chip"><span class="dot"></span>Disponible pour de nouveaux projets</span><span class="chip">Casquette 04 / 06 · Front-End</span></div>
+<div class="mid"><span class="chip">Portfolio © 2026</span><span class="chip dark" data-go="08-contact.html">Discutons →</span></div></header><style>
+.dh{position:relative;height:810px}
+.dh h1{position:absolute;left:80px;top:50px;font-size:96px;z-index:4}
+.browser{position:absolute;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.04),0 40px 80px -30px rgba(30,40,60,.45)}
+.bbar{height:38px;display:flex;align-items:center;gap:7px;padding:0 14px;background:#F2F1EE;border-bottom:1px solid #E6E3DD}
+.bbar i{width:11px;height:11px;border-radius:50%}
+.url{flex:1;margin:0 60px;height:24px;border-radius:7px;background:#fff;font-size:11px;color:var(--ink3);display:flex;align-items:center;justify-content:center;gap:6px}
+.editor{position:absolute;border-radius:16px;background:#FBFAF8;border:1px solid #E6E3DD;box-shadow:0 30px 60px -30px rgba(30,40,60,.35);font-family:'JetBrains Mono';font-size:12.5px;line-height:1.85;overflow:hidden}
+.editor .tabs{display:flex;gap:2px;background:#F2F1EE;padding:8px 10px 0;font-size:11px}
+.editor .tabs span{padding:7px 12px;border-radius:8px 8px 0 0;color:var(--ink3)}
+.editor .tabs span.on{background:#FBFAF8;color:var(--ink)}
+.code{padding:14px 18px;white-space:pre;color:#3b3b40}
+.k{color:#7343F5}.s{color:#0FA866}.c{color:#A8A39A;font-style:italic}.t{color:#E8204A}.n{color:#1A5FE0}
+.ln{display:inline-block;width:22px;color:#C9C4BB}
+.ai{position:absolute;width:300px;border-radius:18px;padding:14px;z-index:8}
+.ai .msg{font-size:12.5px;line-height:1.55;padding:10px 12px;border-radius:12px;margin-top:8px}
+.devgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px}
+.lab{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.labc{border-radius:24px;height:300px;position:relative;overflow:hidden;padding:24px}
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+.stack span{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500}
+.stack i{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-style:normal;font-size:10px;font-weight:700;color:#fff}
+</style>
+<section class="dh">
+  <div class="hatno" style="position:absolute;left:80px;top:18px">( Casquette 04 ) — Développeuse Front-End &amp; Vibe Coder</div>
+  <h1 class="mega">Je fais<br><span class="sel g">fonctionner<b class="h1"></b><b class="h2"></b></span><br>les choses.</h1>
+  <p style="position:absolute;left:80px;top:480px;width:400px;font-size:16px;line-height:1.7;color:var(--ink2)">Une designer qui livre. Je transforme mes propres maquettes Figma en sites rapides et responsives — HTML, CSS et JavaScript, avec l'IA comme binôme de code.</p>
+  <div style="position:absolute;left:80px;top:600px;display:flex;gap:10px"><span class="chip" style="background:#fff">HTML / CSS</span><span class="chip" style="background:#fff">JavaScript</span><span class="chip" style="background:#fff">Responsive</span><span class="chip" style="background:#fff">Assisté par IA</span></div>
+
+  <div class="browser" style="left:600px;top:30px;width:760px;height:500px">
+    <div class="bbar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><div class="url">🔒 farha-bay.vercel.app</div></div>
+    <img src="img/farha.jpg" style="width:100%;display:block">
+  </div>
+  <div class="editor" style="left:520px;top:390px;width:440px;height:290px;z-index:5">
+    <div class="tabs"><span class="on">Hero.jsx</span><span>styles.css</span><span>invite.js</span></div>
+<div class="code"><span class="ln">1</span><span class="c">// une designer qui livre ✦</span>
+<span class="ln">2</span><span class="k">export default function</span> <span class="n">Hero</span>() {
+<span class="ln">3</span>  <span class="k">return</span> (
+<span class="ln">4</span>    &lt;<span class="t">section</span> className=<span class="s">"hero"</span>&gt;
+<span class="ln">5</span>      &lt;<span class="t">h1</span>&gt;Créez votre invitation
+<span class="ln">6</span>        &lt;<span class="t">em</span>&gt;inoubliable.&lt;/<span class="t">em</span>&gt;&lt;/<span class="t">h1</span>&gt;
+<span class="ln">7</span>      &lt;<span class="t">Button</span> variant=<span class="s">"primary"</span> /&gt;
+<span class="ln">8</span>    &lt;/<span class="t">section</span>&gt;</div>
+  </div>
+  <img src="img/p-dev.webp" style="position:absolute;left:1030px;top:300px;width:340px;height:340px;border-radius:50%;z-index:6;box-shadow:0 0 0 10px #F6F4F0,0 30px 60px -24px rgba(0,0,0,.45)">
+  <div class="ai glass" style="left:1000px;top:640px;width:300px;display:none"></div>
+  
+  <div class="chip" style="position:absolute;left:1180px;top:690px;background:#fff;z-index:7"><span class="dot"></span>Déployé · Vercel</div>
+</section>
+
+<section class="wrap">
+  <div class="sechead" style="margin-top:110px"><h2 class="mega">livré<br><span class="serif" style="letter-spacing:-.02em">&amp; en ligne.</span></h2>
+  <p style="max-width:380px;font-size:15px;line-height:1.7;color:var(--ink2)">De vrais produits, conçus et développés de A à Z — du premier wireframe au bouton « déployer ».</p></div>
+
+  <div class="devgrid">
+    <div style="position:relative;height:620px;border-radius:30px;background:#5A1220;overflow:hidden" class="ph">
+      <div class="browser" style="left:50px;top:60px;width:680px;height:460px"><div class="bbar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><div class="url">🔒 invitation-digitale.tn</div></div><img src="img/farha2.jpg" style="width:100%;display:block"></div>
+      <div style="position:absolute;right:40px;top:130px;width:200px;height:420px;border-radius:30px;padding:8px;background:#1d1d1f;box-shadow:0 30px 50px -20px rgba(0,0,0,.6)"><img src="img/farha-m.jpg" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:23px"></div>
+      <div class="mono" style="position:absolute;left:52px;bottom:34px;color:#E9B8C2">Desktop · Tablette · Mobile — un seul code responsive</div>
+    </div>
+    <div style="padding-top:20px">
+      <span class="hatno">DEV—01 · Produit web</span>
+      <h3 class="mega" style="font-size:88px;margin-top:14px">Farha</h3>
+      <p class="serif" style="font-size:26px;margin-top:6px;color:var(--ink2)">Invitations digitales</p>
+      <p style="font-size:15px;line-height:1.7;color:var(--ink2);margin-top:18px">Une plateforme d'invitations digitales : choisir un modèle, le personnaliser en quelques minutes, et partager un lien qui s'ouvre comme une lettre d'amour et s'anime au scroll. Bilingue français / arabe, thèmes, tarifs et paiement.</p>
+      <div class="meta" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)"><div><span class="mono">Rôle</span><b style="display:block;font-size:14px;font-weight:500;margin-top:4px">Design + front-end</b></div><div><span class="mono">Stack</span><b style="display:block;font-size:14px;font-weight:500;margin-top:4px">JS · Vercel</b></div></div>
+      <span class="chip dark" style="margin-top:26px;font-size:14px;padding:12px 20px">Voir le site ↗</span>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:110px;align-items:stretch">
+    <div class="editor ph" style="position:relative;height:420px">
+      <div class="tabs"><span class="on">✳ Binôme avec l'IA</span><span>prompt.md</span></div>
+      <div style="padding:22px;font-family:Poppins;font-size:14px">
+        <div style="display:flex;justify-content:flex-end"><div style="background:#1d1d1f;color:#fff;padding:12px 16px;border-radius:16px 16px 4px 16px;max-width:340px">Construis le hero de l'invitation depuis ma frame Figma — garde la serif italique, ajoute une apparition au scroll.</div></div>
+        <div style="display:flex;gap:10px;margin-top:16px"><span style="width:28px;height:28px;border-radius:8px;background:#D97757;color:#fff;display:grid;place-items:center;flex:0 0 28px">✳</span><div style="background:#fff;border:1px solid var(--line);padding:12px 16px;border-radius:16px 16px 16px 4px;max-width:380px;color:var(--ink2)">C'est fait — HTML sémantique, typo fluide avec <code style="font-family:JetBrains Mono;font-size:12px;background:#F2F1EE;padding:1px 5px;border-radius:4px">clamp()</code> et une apparition via IntersectionObserver. Tu veux une version sans animation ?</div></div>
+        <div style="display:flex;justify-content:flex-end;margin-top:16px"><div style="background:#1d1d1f;color:#fff;padding:12px 16px;border-radius:16px 16px 4px 16px">Oui, toujours. ♡</div></div>
+      </div>
+    </div>
+    <div style="padding:30px 10px 0 30px">
+      <span class="hatno">DEV—02 · Vibe coding</span>
+      <h3 class="mega" style="font-size:62px;margin-top:14px">l'IA, mon<br><span class="sel g">binôme de code.<b class="h1"></b><b class="h2"></b></span></h3>
+      <p style="font-size:15px;line-height:1.7;color:var(--ink2);margin-top:22px;max-width:460px">Je conçois avec intention et je construis avec l'IA — je rédige les prompts, je relis et j'affine du vrai code. Résultat : des prototypes en quelques heures, des sites en production en quelques jours, et un œil de designer sur chaque pixel livré.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:110px">
+    <span class="hatno">( Labo ) — expériences créatives</span>
+    <div class="lab" style="margin-top:28px">
+      <div class="labc ph" style="background:#BFEFD6"><span class="mono" style="color:#064">exp.01 · apparition au scroll</span><div style="position:absolute;left:24px;right:24px;bottom:24px"><div style="height:16px;border-radius:8px;background:#fff;width:90%;margin-bottom:10px"></div><div style="height:16px;border-radius:8px;background:#fff;width:70%;margin-bottom:10px;opacity:.7"></div><div style="height:16px;border-radius:8px;background:#fff;width:50%;opacity:.4"></div></div></div>
+      <div class="labc ph" style="background:#1d1d1f"><span class="mono" style="color:#999">exp.02 · loupe du dock</span><div style="position:absolute;left:50%;bottom:40px;transform:translateX(-50%);display:flex;gap:8px;align-items:flex-end;padding:10px;border-radius:18px;background:rgba(255,255,255,.12)"><i style="width:34px;height:34px;border-radius:9px;background:#FFB300"></i><i style="width:46px;height:46px;border-radius:12px;background:#E8204A"></i><i style="width:60px;height:60px;border-radius:15px;background:#7343F5"></i><i style="width:46px;height:46px;border-radius:12px;background:#0FA866"></i><i style="width:34px;height:34px;border-radius:9px;background:#1A5FE0"></i></div></div>
+      <div class="labc ph" style="background:#E9DEFF"><span class="mono" style="color:#5B3BC4">exp.03 · typo responsive</span><div class="mega" style="position:absolute;left:24px;bottom:20px;font-size:90px;color:#5B3BC4">Aa<span class="serif" style="font-size:60px">→</span><span style="font-size:40px">Aa</span></div></div>
+    </div>
+  </div>
+
+  <div style="margin-top:100px;display:flex;justify-content:space-between;align-items:center">
+    <h3 class="mega" style="font-size:56px">ma <span class="serif" style="letter-spacing:-.02em">stack.</span></h3>
+    <div class="stack"><span><i style="background:#E34F26">5</i>HTML</span><span><i style="background:#1572B6">3</i>CSS</span><span><i style="background:#F0DB4F;color:#1d1d1f">JS</i>JavaScript</span><span><i style="background:#1d1d1f">▲</i>Vercel</span><span><i style="background:#0055FF">F</i>Framer</span><span><i style="background:#D97757">✳</i>Outils IA</span><span><i style="background:#0052CC">J</i>Jira · Agile</span></div>
+  </div>
+  <p class="mono" style="margin-top:18px;text-align:right">Développement Web Front-End — Opus LAB · certification d'un an</p>
+</section>
+<div class="dock-wrap"><nav class="dock" id="dock"><a class="app" href="index.html" aria-label="Accueil"><div class="tip">Accueil</div><div class="ic" style="background:linear-gradient(160deg,#4a4a50,#18181a)"><svg viewBox="0 0 24 24"><text x="12" y="16.5" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="12" fill="#fff" letter-spacing="-1">ma</text><circle cx="19.3" cy="15.3" r="1.6" fill="#FF4D73"/></svg></div></a><div class="sep"></div><a class="app" href="02-graphic.html" aria-label="Design graphique"><div class="tip">Design graphique</div><div class="ic" style="background:linear-gradient(160deg,#FFE680,#FFB300)"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l6 7-6 11-6-11z"/><circle cx="12" cy="12" r="1.6" fill="#fff"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v7.4"/></svg></div></a><a class="app" href="03-video.html" aria-label="Vidéo & Motion"><div class="tip">Vidéo & Motion</div><div class="ic" style="background:linear-gradient(160deg,#FF8FA8,#E8204A)"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 7l3-4h3l-3 4M10 7l3-4h3l-3 4"/><path d="M10.5 11v6l5-3z" fill="#fff"/></svg></div></a><a class="app" href="04-uiux.html" aria-label="Design UI/UX"><div class="tip">Design UI/UX</div><div class="ic" style="background:linear-gradient(160deg,#C7A8FF,#7343F5)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="13" height="13" rx="2.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.4"/><path d="M11 10l9 3.6-3.9 1.4-1.6 4z" fill="#fff" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></div></a><a class="app active" href="05-dev.html" aria-label="Front-End & Vibe Coding"><div class="tip">Front-End & Vibe Coding</div><div class="ic" style="background:linear-gradient(160deg,#6FF0B4,#0FA866)"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M8 7l-5 5 5 5M16 7l5 5-5 5"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13.5 5l-3 14"/></svg></div></a><a class="app" href="06-recruit.html" aria-label="Recrutement & Business"><div class="tip">Recrutement & Business</div><div class="ic" style="background:linear-gradient(160deg,#79BFFF,#1A5FE0)"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16.5" cy="9.5" r="2.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 19c.6-3.4 2.8-5.2 5.5-5.2S13.4 15.6 14 19M14.6 14.4c2.6-.6 5.4.6 6.4 4.1"/></svg></div></a><a class="app" href="09-aid.html" aria-label="Secourisme"><div class="tip">Secourisme</div><div class="ic" style="background:linear-gradient(160deg,#FF7A7A,#D7151F)"><svg viewBox="0 0 24 24"><path d="M9 3.5h6v5.5h5.5v6H15v5.5H9V15H3.5V9H9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg></div></a><div class="sep"></div><a class="app" href="08-contact.html" aria-label="Contact"><div class="tip">Contact</div><div class="ic" style="background:linear-gradient(160deg,#8CF2E8,#0FA9C4)"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg></div></a></nav></div><script>
+(function(){
+  function fit(){var z=Math.min(1,window.innerWidth/1440);document.documentElement.style.zoom=z;}
+  fit();window.addEventListener('resize',fit);
+  var dock=document.getElementById('dock'),apps=[].slice.call(dock.querySelectorAll('.app'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    dock.addEventListener('mousemove',function(e){apps.forEach(function(a){var r=a.getBoundingClientRect();var d=Math.abs(e.clientX-(r.left+r.width/2));var s=1+Math.max(0,.5*(1-d/140));a.style.transform='scale('+s+') translateY('+(-(s-1)*12)+'px)';a.style.margin='0 '+((s-1)*16)+'px';});});
+    dock.addEventListener('mouseleave',function(){apps.forEach(function(a){a.style.transform='';a.style.margin='';});});
+  }
+  document.querySelectorAll('[data-go]').forEach(function(el){el.addEventListener('click',function(){location.href=el.getAttribute('data-go');});});
+})();
+</script><script src="anim.js"></script></body></html>
